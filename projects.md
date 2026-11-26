@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Projects
-subtitle: Selected Projects 
+subtitle: Selected Projects
 author: Adnan Sadik
 meta_description: "Projects - Adnan Sadik | Machine Learning, Data Science, and Quantitative Finance projects including cryptocurrency trading systems and AI-powered tools"
 keywords: "Adnan Sadik projects, machine learning projects, data science portfolio, crypto trading, AI file organizer, Bayesian filtering, statistical decision making"
@@ -41,7 +41,7 @@ mathjax: true
 <div class="projects-section">
 
 <div class="current-project-card">
-<h2>Current Project</h2>
+<h2>Featured Project</h2>
 
 <div class="project-item">
 <div class="project-header">
@@ -54,7 +54,7 @@ mathjax: true
 </div>
 </div>
 <p>
-  Transforming wellness guidance from generic advice into an active personal partnership. Built under Samsung Lifenology Lab's entrepreneurial program with direct funding and mentorship. The system continuously ingests Samsung Health wearable signals and orchestrates a multi-agent AI pipeline to learn each member's individual patterns, surface personalized interventions they will actually complete, and project how present habits reshape their thirty-day trajectory — building durable behavior through changes people sustain.
+  Transforming wellness guidance from generic advice into an active personal partnership. Built over six months under Samsung Lifenology Lab's industry–academia program with direct funding and mentorship, and presented at Demo Day at the Samsung Financial Campus. The system continuously ingests Samsung Health wearable signals and orchestrates a multi-agent AI pipeline to learn each member's individual patterns, surface personalized interventions they will actually complete, and project how present habits reshape their thirty-day trajectory — building durable behavior through changes people sustain.
 </p>
 <ul class="project-highlights">
   <li>Multi-agent AI pipeline using a typed state graph to orchestrate pattern mining, personal effect calibration, intervention ranking, and clinical escalation workflows.</li>
@@ -66,10 +66,10 @@ mathjax: true
 <div class="shi-card" style="background: linear-gradient(135deg, #F0E5D8 0%, #FAF3E0 100%); border-radius: 10px; padding: 20px; margin: 20px 0; border-left: 4px solid #D95F18;">
   <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px;">
     <div>
-      <div style="font-size: 12px; color: #8a7060; font-weight: 500; letter-spacing: 0.5px; text-transform: uppercase;">Active Entrepreneurial Initiative</div>
+      <div style="font-size: 12px; color: #8a7060; font-weight: 500; letter-spacing: 0.5px; text-transform: uppercase;">Industry–Academia Initiative · Apr – Sep 2026</div>
       <div style="font-size: 18px; font-weight: 700; color: #3A2C29; margin-top: 6px;">Samsung Health × Wellness</div>
     </div>
-    <div style="background: #D95F18; color: white; padding: 6px 12px; border-radius: 6px; font-size: 11px; font-weight: 600; text-transform: uppercase;">In Progress</div>
+    <div style="background: #6B7F5E; color: white; padding: 6px 12px; border-radius: 6px; font-size: 11px; font-weight: 600; text-transform: uppercase;">Completed</div>
   </div>
   <hr style="border: none; border-top: 1px solid #D6C6A9; margin: 16px 0;">
   <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; font-size: 12px;">
@@ -86,12 +86,15 @@ mathjax: true
 <a href="https://lifenologylab.co.kr/project/project3_Connection_9.php" class="project-link">
 <span class="link-icon">🔗</span> View on Lifenology Lab
 </a>
+<a href="{{ '/2026-11-11-loop-on-a-person/' | relative_url }}" class="project-link">
+<span class="link-icon">📝</span> Read the write-up
+</a>
 </div>
 
 </div>
 
 <div class="completed-projects-card">
-<h2> Completed Projects</h2>
+<h2>Completed Projects</h2>
 
 <div class="project-item">
 <div class="project-header">
@@ -240,14 +243,14 @@ mathjax: true
 
 <div class="project-item">
 <div class="project-header">
-<h3>Yut AI - Korean Traditional Board Game AI</h3>
+<h3>Yut AI — Korean Traditional Board Game AI</h3>
 <div class="tech-stack">
 <span class="tech-tag">Python</span>
 <span class="tech-tag">Game Theory</span>
 <span class="tech-tag">Bayesian Optimization</span>
 </div>
 </div>
-<p>Developed strategy bots for Yut, a traditional Korean board game competition. Tested minimax tree search and heuristic-based strategies. Final approach used heuristic evaluation with Bayesian optimization (Gaussian Process + UCB) for weight tuning. Consistently outperforms baseline strategy with 54-56% win rate.</p>
+<p>Developed strategy bots for Yut, a traditional Korean board game competition. Tested minimax tree search and heuristic-based strategies. Final approach used heuristic evaluation with Bayesian optimization (Gaussian Process + Expected Improvement) for weight tuning. Consistently outperforms the baseline strategy, at a 54–56% win rate.</p>
 
 <div class="yut-card">
   <div class="yut-top">
@@ -413,7 +416,7 @@ mathjax: true
 
 <div class="project-item">
 <div class="project-header">
-<h3>Statistical Decision Making </h3>
+<h3>Statistical Decision Making</h3>
 <div class="tech-stack">
 <span class="tech-tag">Python</span>
 <span class="tech-tag">Bayesian Inference</span>
@@ -502,7 +505,7 @@ mathjax: true
 <span class="tech-tag">NLP</span>
 </div>
 </div>
-<p>Built a BERT-based sarcasm classifier with Hugging Face and TweetEval for real-time inference, demonstrating advanced natural language processing capabilities.</p>
+<p>Built a BERT-based sarcasm classifier with Hugging Face and TweetEval for real-time inference.</p>
 <a href="https://github.com/yayme/Bazinga-" class="project-link">
 <span class="link-icon">📂</span> View on GitHub
 </a>

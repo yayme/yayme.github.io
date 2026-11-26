@@ -4,6 +4,71 @@ Running record of changes to this repo, newest first. This file is listed under 
 
 ---
 
+## 2026-11-26 — Resume page: core problem / contribution format
+
+Every work-experience and project entry in `resume.md` now follows the same shape: an optional
+supervisor line, then **Core problem:** (the question the work answers) and **Contribution:**
+(what Adnan did). Eleven entries, 22 labels.
+
+- Supervisors taken from `~/resume/Adnan_Sadik_Resume_Research_Intern.pdf` — names only, per
+  instruction: Dr. Wang Peng (Huawei), Dr. Mujin Cheon (HayanMind), Professor Jae Kyoung Kim (IBS),
+  Professor Alice Oh (Users & Information Lab), Professor Hyunwoo J. Kim (Samsung Lifenology).
+  Data Strategy Lab has no supervisor listed, so that entry has none.
+- Projects that had only a one-line blurb (CUDA kernel, volatility, SignalCraft, Yut, file
+  organizer) gained a core problem written from their existing content; no new claims or numbers.
+- Typo fixed: "Users & Informations Lab" → "Users & Information Lab".
+- New CSS: `.entry-label`, `.supervisor-line` (plus dark-mode variants).
+- **Pre-existing CSS bug fixed.** The stylesheet's "Responsive Design" block had lost its
+  `@media (max-width: 768px) {` opener, so the mobile overrides (reduced card padding, left-aligned
+  company headers) applied at every width, and the orphan closing brace swallowed any rule added
+  after it — which is how it was noticed. Desktop padding is restored.
+
+Left alone: leadership and volunteer entries (tutoring, AoPS, Mercor), where a "core problem" would
+be forced; the commented-out Samsung work-experience block; and all dates, which the PDF disagrees
+with in places (Huawei Dec 2025 vs Jan 2026, HayanMind Aug 2026 vs present).
+
+**Second pass, same day, per Adnan:**
+
+- Huawei core problem and contribution replaced with his own wording (SGLang, vLLM, Marconi;
+  evaluation protocol and small optimizations; presenting and supporting a senior researcher).
+- HayanMind core problem now has two halves — model end (rare, bursty purchase events) and
+  deployment end (distribution shift makes a model stale, retraining costs, so when is it worth it).
+- Data Strategy Lab entry deleted.
+- Section order is now Work Experience → Other Industry Experience → Projects → Technical Skills →
+  Honors → Other Experience → Certifications → Other Interests.
+- Samsung Lifenology moved out of Projects into a new **Other Industry Experience** section, in the
+  experience format with dates and supervisor; core problem replaced with his sentence about
+  agentic frameworks for personalized health research.
+- Leadership and Volunteer section replaced by **Other Experience**, a plain list with no boxes:
+  freshman tutor, math olympiad tutor, Mercor, AoPS grader. The "Country Representative" entry was
+  dropped since it was not in the list he gave.
+- Certifications and Other Interests are plain lists too; the 🏆 emoji is gone and the certificate
+  is a plain "View certificate" link.
+
+---
+
+## 2026-11-24 — Samsung project marked finished on the projects page
+
+Light pass over `projects.md` only; the rest of the page was left as it is.
+
+- Section heading "Current Project" → "Featured Project"; the "In Progress" badge is now a green
+  "Completed", and the card label reads "Industry–Academia Initiative · Apr – Sep 2026".
+- Intro sentence now says it was built over six months and presented at Demo Day at the Samsung
+  Financial Campus.
+- Added a second link button, "Read the write-up", pointing at the blog post
+  (`/2026-11-11-loop-on-a-person/`, verified 200 locally) beside the Lifenology Lab link.
+- Small copy fixes: stray leading space in the "Completed Projects" heading and trailing spaces in
+  the "Statistical Decision Making" heading and the page subtitle; "Yut AI - " → en dash;
+  "54-56%" → "54–56%"; dropped "demonstrating advanced natural language processing capabilities"
+  from the sarcasm detector.
+
+**Resolved:** the Yut text said "Gaussian Process + UCB" while its card said "GP + EI". The repo
+settles it — `optimize_weights.py` calls `skopt.gp_minimize(..., acq_func='EI', xi=0.01)`, so the
+card was right and the prose now reads "Gaussian Process + Expected Improvement". (The call also
+passes `kappa=1.96`, which skopt ignores for EI; that is probably where the UCB claim came from.)
+
+---
+
 ## 2026-11-11 — Education page unpublished, recent events updated
 
 - **Education removed from the website, kept in the repo.** Dropped from `navbar-links` and from

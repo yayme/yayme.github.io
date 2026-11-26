@@ -73,8 +73,9 @@ keywords: "Adnan Sadik resume, data scientist, machine learning experience, AI r
     <span class="role">Research & Software Intern</span>
     <span class="date">Dec 2025 – Mar 2026</span>
   </div>
-  <p>Worked at Huawei Theory Lab on Algorithms and AI Systems, focusing on LLM inference algorithms and optimal cache management using C++ and CUDA.</p>
-  <p> <strong>Core Problem</strong>: How can memory and caching be managed in hybrid architectures that integrate attention and Mamba layers to optimize latency and throughput? </p>
+  <p class="supervisor-line">Supervisor: <strong>Dr. Wang Peng</strong></p>
+  <p><span class="entry-label">Core problem:</span> Strategies to manage memory and caching in hybrid architectures that interleave attention and Mamba layers, so that latency and throughput are optimized.</p>
+  <p><span class="entry-label">Contribution:</span> Studied state-of-the-art approaches in SGLang, vLLM and Marconi; built an evaluation protocol and tested small optimizations; presented the topic and supported a senior researcher's work on it.</p>
 </div>
 
 <div class="experience-item">
@@ -83,8 +84,9 @@ keywords: "Adnan Sadik resume, data scientist, machine learning experience, AI r
     <span class="role">Machine Learning Engineer Intern</span>
     <span class="date">Jun 2026 – Aug 2026</span>
   </div>
-  <p>Built and evaluated dynamic pricing models using Transformer-based sequential architectures for user behavior prediction and decision-making.</p>
-  <p>Worked on temporal event modeling and rare-event modeling for purchase prediction, applying Hawkes processes and other time-aware ML techniques to improve forecasting under sparse, high-impact outcomes.</p>
+  <p class="supervisor-line">Supervisor: <strong>Dr. Mujin Cheon</strong></p>
+  <p><span class="entry-label">Core problem:</span> <em>Model end:</em> purchases are rare, bursty and arrive as an irregular event stream, so they are hard to predict well enough to price against. <em>Deployment end:</em> distribution shift makes a deployed model go stale, while training and deploying a new one carries real cost — so how do you build an evaluation and deployment protocol that decides when it is worth doing?</p>
+  <p><span class="entry-label">Contribution:</span> Built and evaluated dynamic pricing models on Transformer-based sequential architectures for user behaviour prediction, and applied Hawkes processes and other time-aware methods to rare-event purchase forecasting. Developed a measurement protocol that separates model decay from window difficulty, and off-policy evaluation with counterfactual simulators and regret curves.</p>
 </div>
 
 <div class="experience-item">
@@ -93,61 +95,42 @@ keywords: "Adnan Sadik resume, data scientist, machine learning experience, AI r
     <span class="role">Machine Learning Research Intern</span>
     <span class="date">Dec 2024 – June 2025</span>
   </div>
-  <p>Developed Deep learning pipelines for classifying sleep disorders and contributing to two research projects.</p>
-    <p> <strong>Core problem:</strong> How do we build architectures that exploit the quasi-periodic, multimodal structure of physiological signals and the underlying sleep stage dynamics and circadian rhythms for robust sleep disorder classification when labeled data is scarce?
-  </p>
+  <p class="supervisor-line">Supervisor: <strong>Professor Jae Kyoung Kim</strong></p>
+  <p><span class="entry-label">Core problem:</span> How do we build architectures that exploit the quasi-periodic, multimodal structure of physiological signals, along with sleep stage dynamics and circadian rhythms, for robust sleep disorder classification when labelled data is scarce?</p>
+  <p><span class="entry-label">Contribution:</span> Developed end-to-end deep learning pipelines (CNN, LSTM, ResNet) for sleep disorder classification from heart rate and oxygen saturation recordings, using self-supervised pre-training and hybrid architectures to hold up under limited labels. Also modelled non-Markovian delays in birth–death processes with likelihood-based methods and physics-informed neural networks.</p>
 </div>
 <div class="experience-item">
   <div class="company-header">
-    <h3>Users & Informations Lab, KAIST</h3>
+    <h3>Users &amp; Information Lab, KAIST</h3>
     <span class="role">Undergraduate Researcher, Project: ChatGPT Voices</span>
     <span class="date">Aug 2024 -- Dec 2024</span>
   </div>
-  <p>Built a cultural benchmark dataset for low resource language and evaluated LLMs on language and reasoning tasks. Coauthored research paper accepted into AACL-IJCNLP 2025 Workshop.</p>
-  <p><strong>Core Problem:</strong> How does chain of thought and chain of reasoning for LLMs break when dealing with language specific contexts? </p>
-</div>
-
-<div class="experience-item">
-  <div class="company-header">
-    <h3>Data Strategy Lab, KAIST</h3>
-    <span class="role">Research Intern</span>
-    <span class="date">Apr 2024 – May 2024</span>
-  </div>
-  <p>Studied fairness in AI; reviewed and researched bias mitigation techniques.</p>
-  <p><strong>Core Problem:</strong> What pre training, in training and post training methods can we deploy in order to prevent AI from permeating biases? </p>
+  <p class="supervisor-line">Supervisor: <strong>Professor Alice Oh</strong></p>
+  <p><span class="entry-label">Core problem:</span> Where does chain-of-thought reasoning in large language models break down once the task depends on language-specific and cultural context rather than on English-centric knowledge?</p>
+  <p><span class="entry-label">Contribution:</span> Built a cultural benchmark dataset for a low-resource language and ran the evaluation across proprietary and open-source models on language and reasoning tasks. Co-authored the resulting paper, accepted at an AACL-IJCNLP 2025 workshop.</p>
 </div>
 
 </div>
 
 <div class="section-card">
-<h2>Technical Skills</h2>
+<h2>Other Industry Experience</h2>
 
-<ul class="skills-list">
-  <li><strong>Languages:</strong> Python, C++, C, F#, SQL, JavaScript, Scala</li>
-  <li><strong>Libraries & Frameworks:</strong> CUDA, PyTorch, NumPy, Pandas, Scikit-learn, SciPy, Django, FastAPI</li>
-  <li><strong>Tools:</strong> PostgreSQL, Docker, Shell Scripting</li>
-  <li><strong>Software Development:</strong> Object Oriented Programming, Algorithm Design, Functional Programming, Concurrency, Multithreading, Parallel Computing, Database Management</li>
-  <li><strong>Mathematics & Statistics:</strong> Stochastic Modeling (Markov Processes, Birth Death Models, Quasi Steady State), Time Series (State Space Models), Statistical Inference, Linear Models, Convex Optimization</li>
-</ul>
+<div class="experience-item">
+  <div class="company-header">
+    <h3>Samsung Lifenology Lab, South Korea</h3>
+    <span class="role">Student Entrepreneur, LIFENOLOGY LAB Industry&ndash;Academia Program</span>
+    <span class="date">Apr 2026 &ndash; Sep 2026</span>
+  </div>
+  <p class="supervisor-line">Supervisor: <strong>Professor Hyunwoo J. Kim</strong></p>
+  <p><span class="entry-label">Core problem:</span> How can agentic frameworks be used to perform personalized health research, using wearable data ingestion together with population knowledge as context?</p>
+  <p><span class="entry-label">Contribution:</span> Led a KAIST team in a funded industry&ndash;academia programme and owned technical direction. Built a multi-agent system over Samsung Health data: per-user pattern mining, N-of-1 effect estimation, a ranking policy that weighs predicted effect against the probability of acceptance, and thirty-day what-if trajectory simulation.</p>
+  <a href="https://lifenologylab.co.kr/project/project3_Connection_9.php" class="project-link">Lifenology Lab</a>
+</div>
 
 </div>
 
 <div class="section-card">
 <h2>Projects</h2>
-
-<div class="project-item">
-<div class="project-header">
-<h3>Samsung Lifenology Lab Project</h3>
-<div class="tech-stack">
-<span class="tech-tag">State Graph</span>
-<span class="tech-tag">Claude API</span>
-<span class="tech-tag">FastAPI</span>
-<span class="tech-tag">Next.js</span>
-</div>
-</div>
-<p>Funded and mentored by Samsung Lifenology Lab. Multi agent AI system transforming wellness guidance from static advice into active personal partnerships. Ingests Samsung Health wearable signals, learns individual patterns, and surfaces interventions that members are most likely to complete and sustain.</p>
-<a href="https://lifenologylab.co.kr/project/project3_Connection_9.php" class="project-link">Lifenology Lab</a>
-</div>
 
 <div class="project-item">
 <div class="project-header">
@@ -158,7 +141,8 @@ keywords: "Adnan Sadik resume, data scientist, machine learning experience, AI r
 <span class="tech-tag">PyTorch</span>
 </div>
 </div>
-<p>Efficient sparse attention kernel with Longformer masking and Flash Attention style online softmax, achieving 1.8× speedup and O(1) memory complexity.</p>
+<p><span class="entry-label">Core problem:</span> Dense attention costs O(n&sup2;) in time and memory. How much of that can be removed by skipping tile pairs that the mask makes irrelevant, without ever materialising the score matrix?</p>
+<p><span class="entry-label">Contribution:</span> Wrote a sparse attention kernel in CUDA with Longformer-style masking and Flash-Attention-style online softmax, cutting complexity to O(n&middot;w) and per-thread memory to O(1), for a 1.8&times; speedup. Wrapped as a PyTorch extension and benchmarked against dense attention.</p>
 
 <div class="cuda-card">
   <div class="cuda-top">
@@ -200,10 +184,8 @@ keywords: "Adnan Sadik resume, data scientist, machine learning experience, AI r
     </div>
   </div>
 
-  <p>
-    Estimated cryptocurrency rolling volatility using a mean-reverting stochastic differential equation with online Bayesian filtering.
-    Results were benchmarked against GARCH(1,1) and GARCH(2,2) models under a strict out-of-sample evaluation setup.
-  </p>
+  <p><span class="entry-label">Core problem:</span> Volatility is latent and arrives only through noisy prices. Does treating it as a continuous-time stochastic state and filtering it online beat the standard discrete-time GARCH baselines out of sample?</p>
+  <p><span class="entry-label">Contribution:</span> Modelled rolling volatility as a mean-reverting stochastic differential equation and estimated it online with Kalman and particle filters, benchmarked against GARCH(1,1) and GARCH(2,2) under a strict out-of-sample setup.</p>
 
   <div class="vol-card">
     <div class="vol-top">
@@ -257,7 +239,8 @@ keywords: "Adnan Sadik resume, data scientist, machine learning experience, AI r
 <div class="project-item">
 <h4>SignalCraft: Crypto Alpha Discovery System</h4>
 <div class="tech-stack">Python, Quant Research, Backtesting</div>
-<p>Developed a modular pipeline to identify and backtest predictive signals from crypto spot data. Achieved ~52% hit rate and Sharpe ratio > 1 using ensemble models and adaptive trading strategies.</p>
+<p><span class="entry-label">Core problem:</span> Which signals in crypto spot data carry predictive content that survives transaction costs and an honest backtest, rather than disappearing out of sample?</p>
+<p><span class="entry-label">Contribution:</span> Built a modular pipeline to generate and backtest candidate signals, reaching a ~52% hit rate and Sharpe above 1 with ensemble models and adaptive execution.</p>
 <a href="https://github.com/yayme/Crypto-SignalCraft" class="project-link">GitHub</a>
 </div>
 
@@ -270,7 +253,8 @@ keywords: "Adnan Sadik resume, data scientist, machine learning experience, AI r
 <span class="tech-tag">Bayesian Optimization</span>
 </div>
 </div>
-<p>Built a game AI agent using minimax lookahead with Bayesian optimization, achieving 56.5% win rate with 8 optimized policy weights.</p>
+<p><span class="entry-label">Core problem:</span> Yut is adversarial and stochastic, so the game tree branches on chance at every move and deep search buys little. What is worth searching, and how should the evaluation function be weighted?</p>
+<p><span class="entry-label">Contribution:</span> Built an agent combining minimax lookahead and pruning with a heuristic evaluation over progress, capture, tempo and risk, then tuned its eight policy weights by Bayesian optimization (Gaussian Process with Expected Improvement) to a 56.5% win rate against the baseline.</p>
 
 <div class="yut-card">
   <div class="yut-top">
@@ -314,7 +298,8 @@ keywords: "Adnan Sadik resume, data scientist, machine learning experience, AI r
 <span class="tech-tag">Embeddings</span>
 </div>
 </div>
-<p>Real-time file sorter using semantic embeddings to automatically classify and organize files, achieving 40% efficiency gain and 60% time savings.</p>
+<p><span class="entry-label">Core problem:</span> Filing by extension or filename ignores what a document is about. Can files be routed by content, continuously and without the user being asked?</p>
+<p><span class="entry-label">Contribution:</span> Built a real-time sorter that embeds document content with spaCy and routes each file by cosine similarity, with TF-IDF as fallback and Watchdog triggering on filesystem events: 40% efficiency gain and 60% less manual sorting.</p>
 
 <div class="fo-card">
   <div class="fo-top">
@@ -373,6 +358,19 @@ keywords: "Adnan Sadik resume, data scientist, machine learning experience, AI r
 </div>
 
 <div class="section-card">
+<h2>Technical Skills</h2>
+
+<ul class="skills-list">
+  <li><strong>Languages:</strong> Python, C++, C, F#, SQL, JavaScript, Scala</li>
+  <li><strong>Libraries & Frameworks:</strong> CUDA, PyTorch, NumPy, Pandas, Scikit-learn, SciPy, Django, FastAPI</li>
+  <li><strong>Tools:</strong> PostgreSQL, Docker, Shell Scripting</li>
+  <li><strong>Software Development:</strong> Object Oriented Programming, Algorithm Design, Functional Programming, Concurrency, Multithreading, Parallel Computing, Database Management</li>
+  <li><strong>Mathematics & Statistics:</strong> Stochastic Modeling (Markov Processes, Birth Death Models, Quasi Steady State), Time Series (State Space Models), Statistical Inference, Linear Models, Convex Optimization</li>
+</ul>
+
+</div>
+
+<div class="section-card">
 <h2>Honors & Awards</h2>
 
 <div class="award-item">
@@ -398,56 +396,32 @@ keywords: "Adnan Sadik resume, data scientist, machine learning experience, AI r
 </div>
 
 <div class="section-card">
-<h2>Leadership and Volunteer Experience</h2>
+<h2>Other Experience</h2>
 
-<div class="leadership-item">
-<h4>Tutor</h4>
-<p>Tutored KAIST freshmen in Calculus and Programming; mentored students for math olympiads.</p>
-</div>
-
-<div class="leadership-item">
-<h4>Country Representative</h4>
-<p>Handled student finances and onboarding; facilitated communication with faculty and student body.</p>
-</div>
-
-<div class="experience-item">
-  <div class="company-header">
-    <h3>Art of Problem Solving (AoPS)</h3>
-    <span class="role">Olympiad Math Grader</span>
-    <span class="date">2023 – Present</span>
-  </div>
-  <p>Graded advanced mathematics olympiad problems and provided detailed feedback to students participating in math competitions.</p>
-</div>
-
-<div class="experience-item">
-  <div class="company-header">
-    <h3>Mercor</h3>
-    <span class="role">AI Reasoning Expert & Mathematical Problem Designer</span>
-    <span class="date">Sep 2025 – Dec 2025</span>
-  </div>
-  <p>Designed mathematical reasoning problems for IMO Frontier Math project. Created challenging problem sets testing advanced mathematical concepts and logical reasoning for AI model evaluation.</p>
-</div>
+<ul class="skills-list">
+  <li><strong>Freshman tutor, KAIST</strong> — Calculus and introductory programming, assigned by the university to support first-year undergraduates.</li>
+  <li><strong>Math olympiad tutor</strong> — Mentored students preparing for mathematics olympiads.</li>
+  <li><strong>Mercor</strong>, AI Reasoning Expert &amp; Mathematical Problem Designer (Sep 2025 &ndash; Dec 2025) — Designed olympiad-level reasoning problems for the IMO Frontier Math project, used to evaluate AI models.</li>
+  <li><strong>Art of Problem Solving (AoPS)</strong>, Olympiad Math Grader (2023 &ndash; present) — Graded advanced olympiad problems and gave detailed feedback to competitors.</li>
+</ul>
 
 </div>
 
 <div class="section-card">
 <h2>Certifications</h2>
 
-<div class="certification-item">
-<h4>Bloomberg Market Concepts (BMC)</h4>
-<p>Comprehensive financial markets education covering Economics, Currencies, Fixed Income, and Equities.</p>
-<a href="https://portal.bloombergforeducation.com/certificates/5gjUKVbqNyprfVUKpEvhMjSj" class="certification-link" target="_blank">🏆 View Certificate</a>
-</div>
+<ul class="skills-list">
+  <li><strong>Bloomberg Market Concepts (BMC)</strong> — Economics, currencies, fixed income and equities. <a href="https://portal.bloombergforeducation.com/certificates/5gjUKVbqNyprfVUKpEvhMjSj" target="_blank">View certificate</a></li>
+</ul>
 
 </div>
 
 <div class="section-card">
 <h2>Other Interests</h2>
 
-<div class="interest-item">
-<h4>Competitive Chess</h4>
-<p>Top 1% on Chess.com; winner of national and regional tournaments.</p>
-</div>
+<ul class="skills-list">
+  <li><strong>Competitive chess</strong> — Top 1% on Chess.com; winner of national and regional tournaments.</li>
+</ul>
 
 </div>
 
@@ -1650,6 +1624,7 @@ html[data-theme="dark"] {
 }
 
 /* Responsive Design */
+@media (max-width: 768px) {
   .resume-container {
     padding: 0.5rem;
   }
@@ -1666,6 +1641,24 @@ html[data-theme="dark"] {
     text-align: left;
   }
 }
+/* Core problem / Contribution entry format */
+.entry-label {
+  font-weight: 700;
+  color: #C4470D;
+}
+
+.supervisor-line {
+  font-size: 0.9rem;
+  color: #6D5A4D;
+  margin: 0.2rem 0 0.7rem;
+}
+
+.supervisor-line strong { color: #3A2C29; font-weight: 600; }
+
+[data-theme="dark"] .entry-label { color: #FF8A4C; }
+[data-theme="dark"] .supervisor-line { color: #D6C6A9; }
+[data-theme="dark"] .supervisor-line strong { color: #F5E8C7; }
+
 </style>
 
 <style>

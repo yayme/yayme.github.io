@@ -8,29 +8,51 @@ keywords: "Adnan Sadik research, marked temporal point process, online event pro
 
 <div class="rp">
 
-<p class="rp-interests"><span class="rp-interests-label">Research interests</span> Applied AI, mathematical modeling, deep learning, marked temporal point processes, online event processing</p>
+<p class="rp-interests"><span class="rp-interests-label">Research interests</span> Mathematical biology, applied AI, statistical modeling, diffusion models</p>
 
 <h2>Education</h2>
 
 <div class="rp-entry">
   <div class="rp-head"><span class="rp-org">Korea Advanced Institute of Science and Technology (KAIST)</span><span class="rp-date">2023 – Dec 2027 (expected)</span></div>
   <div class="rp-meta">B.S. Mathematics and Computer Science, double major · South Korea</div>
-  <p class="rp-text">Coursework concentrated in probability theory, mathematical statistics, machine learning, deep learning, reinforcement learning, statistical decision making, and dynamic programming.</p>
+  <p class="rp-text">Relevant coursework: probability theory, mathematical statistics, algorithms, machine learning, deep learning, reinforcement learning, statistical decision making, economics and dynamic programming.</p>
 </div>
+
+<h2>Publications</h2>
+
+<div class="rp-entry">
+  <div class="rp-head"><span class="rp-org">BLUCK: A Benchmark Dataset for Bengali Linguistic Understanding and Cultural Knowledge</span><span class="rp-date">AACL-IJCNLP 2025</span></div>
+  <div class="rp-meta">Daeen Kabir, Minhajur Rahman Chowdhury Mahim, Sheikh Shafayat, <strong>Adnan Sadik</strong>, Arian Ahmed, Eunsu Kim, Alice Oh</div>
+  <div class="rp-meta">AACL-IJCNLP 2025 Workshop · <a href="https://aclanthology.org/2025.banglalp-1.14/">ACL Anthology</a></div>
+</div>
+
+<div class="rp-entry">
+  <div class="rp-head"><span class="rp-org">Generalizable digital screening for sleep disorders across diverse populations</span><span class="rp-date">under review</span></div>
+  <div class="rp-meta">Olive R. Cawiding<sup>†</sup>, Su Jung Choi<sup>†</sup>, <strong>Adnan Sadik</strong>, Yun Min Song, Darren Mansfield, Garun S. Hamilton, Shantha Rajaratnam, Sinh Lu, Flora Le, Bei Bei, Eun Yeon Joo<sup>*</sup>, Jae Kyoung Kim<sup>*</sup></div>
+  <div class="rp-meta">Under review, <em>npj Digital Medicine</em></div>
+</div>
+
+<p class="rp-footnote"><sup>†</sup> equal contribution · <sup>*</sup> corresponding author</p>
 
 <h2>Research Experience</h2>
 
 <div class="rp-entry">
   <div class="rp-head"><span class="rp-org">Institute for Basic Science</span><span class="rp-date">Dec 2024 – Dec 2025</span></div>
   <div class="rp-meta">Research Intern, <a href="https://www.ibs.re.kr/bimag/">Biomedical Mathematics Group</a> · Supervisor: <strong>Professor Jae Kyoung Kim</strong></div>
-  <p class="rp-text"><span class="rp-thread">Sleep disease prediction.</span> Using self-supervised pre-training for sleep disease classification under limited labels.</p>
-  <p class="rp-text"><span class="rp-thread">Stochastic modeling in cell dynamics.</span> Inferred the non-Markovian delays hidden in birth–death processes, using likelihood-based methods and physics-informed neural networks.</p>
+  <p class="rp-thread-title">Multimodal deep learning for sleep disease prediction</p>
+  <p class="rp-text"><span class="rp-label">Problem.</span> Sleep disorder labels require clinical scoring and are scarce, while the recordings are long multimodal series. At that label budget the inductive bias must come from the architecture and unlabelled data rather than supervision.</p>
+  <p class="rp-text"><span class="rp-label">Contribution.</span> Developed end to end CNN, LSTM and ResNet based models for multimodal time series classification from heart rate and oxygen saturation recordings, and supplied the missing bias through self supervised pre-training and hybrid architectures, improving AUROC from 0.60 to 0.80.</p>
+
+  <p class="rp-thread-title">Stochastic modeling in cell dynamics</p>
+  <p class="rp-text"><span class="rp-label">Problem.</span> Birth death models assume Markovian dynamics, but biological problems often have non Markovian delays. How do you infer a delay distribution that the trajectories do not reveal directly?</p>
+  <p class="rp-text"><span class="rp-label">Contribution.</span> Inferred stochastic (non Markovian) delays in birth death processes from observed dynamics using likelihood based methods and physics informed neural networks.</p>
 </div>
 
 <div class="rp-entry">
-  <div class="rp-head"><span class="rp-org"><a href="https://uilab.kr/">Users &amp; Information Lab</a>, KAIST</span><span class="rp-date">2024 – 2025</span></div>
+  <div class="rp-head"><span class="rp-org"><a href="https://uilab.kr/">Users &amp; Information Lab</a>, KAIST</span><span class="rp-date">Aug 2024 – Dec 2024</span></div>
   <div class="rp-meta">Supervisor: <strong>Professor Alice Oh</strong></div>
-  <p class="rp-text">Built a benchmark for cultural and linguistic understanding in low-resource languages and evaluated proprietary and open-source models against it. Published as <em>BLUCK</em> at an AACL-IJCNLP 2025 workshop — <a href="https://aclanthology.org/2025.banglalp-1.14/">ACL Anthology</a>.</p>
+  <p class="rp-text"><span class="rp-label">Problem.</span> LLM datasets are concentrated in high resource languages. Can an LLM answer cultural and linguistic questions in a low resource language under zero shot and few shot settings?</p>
+  <p class="rp-text"><span class="rp-label">Contribution.</span> Helped build the dataset using a blind review process, ran benchmarking experiments across multiple proprietary and open-source LLMs, and studied cases where the models fail to understand language specific nuances.</p>
 </div>
 
 <h2>Industry Experience</h2>
@@ -38,13 +60,15 @@ keywords: "Adnan Sadik research, marked temporal point process, online event pro
 <div class="rp-entry">
   <div class="rp-head"><span class="rp-org">HayanMind, Seoul</span><span class="rp-date">Jun 2026 – present</span></div>
   <div class="rp-meta">Machine Learning Engineer Intern, R&amp;D Team · Supervisor: <strong>Dr. Mujin Cheon</strong></div>
-  <p class="rp-text">Event processing models (marked temporal point processes) often suffer from temporal distribution shift. How can we measure whether a model is failing to adapt to it? What should the optimal retraining policy and retraining dataset selection be?</p>
+  <p class="rp-text"><span class="rp-label">Problem.</span> Real world event processes can be modeled as marked temporal point processes. A deployed model in such a setting decays as the data distribution shifts, and the decay is confounded by model staleness and by the evaluation window being harder. Can we separate the two, and how do we get a retraining signal from that?</p>
+  <p class="rp-text"><span class="rp-label">Contribution.</span> Built causal transformer models for event time processing, tying the event embedding to the next event head and adding a low rank residual over a frozen semantic basis to concentrate gradient on rare event types. Developed a measurement protocol separating model staleness from window difficulty, and proposed a retraining policy with canary deployment triggered on the separated staleness signal rather than on raw decay.</p>
 </div>
 
 <div class="rp-entry">
   <div class="rp-head"><span class="rp-org">Huawei, Hong Kong SAR</span><span class="rp-date">Jan 2026 – Mar 2026</span></div>
   <div class="rp-meta">Research and Development Intern, Systems Lab · Supervisor: <strong>Dr. Wang Peng</strong></div>
-  <p class="rp-text">LLM inference for hybrid attention–Mamba architectures: throughput, latency and memory optimization in C++ and CUDA, including sparse attention kernels, across vLLM, SGLang and TensorRT.</p>
+  <p class="rp-text"><span class="rp-label">Problem.</span> Serving stacks are tuned for uniform transformer architectures. Hybrid models interleave attention and state space (Mamba) layers with different memory profiles. How should KV cache management and the caching policy be modified for them?</p>
+  <p class="rp-text"><span class="rp-label">Contribution.</span> Contributed to research on optimizing LLM inference for hybrid model architectures, studying frameworks such as vLLM, SGLang and Marconi. Implemented and optimized inference throughput, latency and memory operations in C++ and CUDA, including sparse attention kernels, and owned benchmarking and profiling of the serving path.</p>
 </div>
 
 </div>
@@ -109,6 +133,20 @@ keywords: "Adnan Sadik research, marked temporal point process, online event pro
 
 .rp-thread { font-style: italic; color: #5C4A3F; }
 
+.rp-thread-title {
+  font-style: italic;
+  color: #5C4A3F;
+  margin: 0.9rem 0 0.1rem;
+}
+
+.rp-label { font-weight: 700; color: #8A7566; }
+
+.rp-footnote {
+  margin: 0.4rem 0 0;
+  font-size: 0.84rem;
+  color: #8A7566;
+}
+
 .rp a { color: #C4470D; text-decoration: none; border-bottom: 1px solid rgba(196, 71, 13, 0.3); }
 .rp a:hover { color: #D95F18; border-bottom-color: #D95F18; }
 
@@ -120,7 +158,10 @@ keywords: "Adnan Sadik research, marked temporal point process, online event pro
 [data-theme="dark"] .rp-meta { color: #D6C6A9; }
 [data-theme="dark"] .rp-interests,
 [data-theme="dark"] .rp-text { color: #F5E8C7; }
-[data-theme="dark"] .rp-thread { color: #D6C6A9; }
+[data-theme="dark"] .rp-thread,
+[data-theme="dark"] .rp-thread-title,
+[data-theme="dark"] .rp-label,
+[data-theme="dark"] .rp-footnote { color: #D6C6A9; }
 [data-theme="dark"] .rp a { color: #FF8A4C; }
 
 @media (max-width: 600px) {

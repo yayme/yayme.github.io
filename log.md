@@ -4,6 +4,34 @@ Running record of changes to this repo, newest first. This file is listed under 
 
 ---
 
+## 2026-12-02 — Publications added, wording aligned to the research CV
+
+Source: `~/Downloads/Adnan_Sadik_Research_CV.pdf`, which states a Problem and Contribution for every
+role and is sharper than what the site had.
+
+**Research page**
+- New **Publications** section between Education and Research Experience: BLUCK (AACL-IJCNLP 2025,
+  ACL Anthology link) and "Generalizable digital screening for sleep disorders across diverse
+  populations" (under review, npj Digital Medicine), with the † equal-contribution and
+  * corresponding-author footnote.
+- Every entry now carries the CV's Problem and Contribution text. IBS keeps its two threads with
+  the CV's own headings; the Users & Information Lab dates are the CV's (Aug–Dec 2024).
+- Research interests replaced with the CV's: mathematical biology, applied AI, statistical
+  modeling, diffusion models. Coursework line matches the CV's list.
+- New CSS: `.rp-label`, `.rp-thread-title`, `.rp-footnote`.
+
+**Resume page** — CV wording swapped in for Huawei (KV cache in interleaved attention/state-space
+layers), HayanMind (staleness confounded with window difficulty), IBS, Users & Information Lab and
+Samsung (within-person N-of-1 experiment, output guard, P(adherence) × benefit). Skills now read
+"PDE approximation" and Monte Carlo; honors use the CV's "Jane Street Prize, Best-in-University"
+and "National Olympiad in Informatics"; chess is top 0.1% with a link.
+
+Not changed, worth a decision: the home page still lists interests as "applied AI, deep learning,
+mathematical modeling" (Adnan dictated that), the CV's leadership entries KISA and 7H are not in
+the Other Experience list he specified, and the resume's language list stays a superset of the CV's.
+
+---
+
 ## 2026-11-26 — Resume page: core problem / contribution format
 
 Every work-experience and project entry in `resume.md` now follows the same shape: an optional

@@ -74,8 +74,8 @@ keywords: "Adnan Sadik resume, data scientist, machine learning experience, AI r
     <span class="date">Dec 2025 – Mar 2026</span>
   </div>
   <p class="supervisor-line">Supervisor: <strong>Dr. Wang Peng</strong></p>
-  <p><span class="entry-label">Core problem:</span> Strategies to manage memory and caching in hybrid architectures that interleave attention and Mamba layers, so that latency and throughput are optimized.</p>
-  <p><span class="entry-label">Contribution:</span> Studied state-of-the-art approaches in SGLang, vLLM and Marconi; built an evaluation protocol and tested small optimizations; presented the topic and supported a senior researcher's work on it.</p>
+  <p><span class="entry-label">Core problem:</span> Serving stacks are tuned for uniform transformer architectures. Hybrid models interleave attention and state space (Mamba) layers with different memory profiles. How should KV cache management and the caching policy be modified for them?</p>
+  <p><span class="entry-label">Contribution:</span> Contributed to research on optimizing LLM inference for hybrid model architectures, studying frameworks such as vLLM, SGLang and Marconi. Implemented and optimized inference throughput, latency and memory operations in C++ and CUDA, including sparse attention kernels, and owned benchmarking and profiling of the serving path.</p>
 </div>
 
 <div class="experience-item">
@@ -85,8 +85,8 @@ keywords: "Adnan Sadik resume, data scientist, machine learning experience, AI r
     <span class="date">Jun 2026 – Aug 2026</span>
   </div>
   <p class="supervisor-line">Supervisor: <strong>Dr. Mujin Cheon</strong></p>
-  <p><span class="entry-label">Core problem:</span> <em>Model end:</em> purchases are rare, bursty and arrive as an irregular event stream, so they are hard to predict well enough to price against. <em>Deployment end:</em> distribution shift makes a deployed model go stale, while training and deploying a new one carries real cost — so how do you build an evaluation and deployment protocol that decides when it is worth doing?</p>
-  <p><span class="entry-label">Contribution:</span> Built and evaluated dynamic pricing models on Transformer-based sequential architectures for user behaviour prediction, and applied Hawkes processes and other time-aware methods to rare-event purchase forecasting. Developed a measurement protocol that separates model decay from window difficulty, and off-policy evaluation with counterfactual simulators and regret curves.</p>
+  <p><span class="entry-label">Core problem:</span> Real world event processes can be modeled as marked temporal point processes. A deployed model in such a setting decays as the data distribution shifts, and the decay is confounded by model staleness and by the evaluation window being harder. Can we separate the two, and how do we get a retraining signal from that?</p>
+  <p><span class="entry-label">Contribution:</span> Built causal transformer models for event time processing, tying the event embedding to the next event head and adding a low rank residual over a frozen semantic basis to concentrate gradient on rare event types under a skewed objective. Developed a measurement protocol separating model staleness from window difficulty, each window scored against a matched rate homogeneous Poisson reference, and proposed a retraining policy with canary deployment triggered on the separated staleness signal.</p>
 </div>
 
 <div class="experience-item">
@@ -96,8 +96,8 @@ keywords: "Adnan Sadik resume, data scientist, machine learning experience, AI r
     <span class="date">Dec 2024 – June 2025</span>
   </div>
   <p class="supervisor-line">Supervisor: <strong>Professor Jae Kyoung Kim</strong></p>
-  <p><span class="entry-label">Core problem:</span> How do we build architectures that exploit the quasi-periodic, multimodal structure of physiological signals, along with sleep stage dynamics and circadian rhythms, for robust sleep disorder classification when labelled data is scarce?</p>
-  <p><span class="entry-label">Contribution:</span> Developed end-to-end deep learning pipelines (CNN, LSTM, ResNet) for sleep disorder classification from heart rate and oxygen saturation recordings, using self-supervised pre-training and hybrid architectures to hold up under limited labels. Also modelled non-Markovian delays in birth–death processes with likelihood-based methods and physics-informed neural networks.</p>
+  <p><span class="entry-label">Core problem:</span> Sleep disorder labels require clinical scoring and are scarce, while the recordings are long multimodal series. At that label budget the inductive bias must come from the architecture and unlabelled data rather than supervision. Separately, birth death models assume Markovian dynamics, but biological problems often have non Markovian delays that the trajectories do not reveal directly.</p>
+  <p><span class="entry-label">Contribution:</span> Developed end to end CNN, LSTM and ResNet based models for multimodal time series classification from heart rate and oxygen saturation recordings, supplying the missing bias through self supervised pre-training and hybrid architectures, improving AUROC from 0.60 to 0.80. Inferred stochastic (non Markovian) delays in birth death processes from observed dynamics using likelihood based methods and physics informed neural networks.</p>
 </div>
 <div class="experience-item">
   <div class="company-header">
@@ -106,8 +106,8 @@ keywords: "Adnan Sadik resume, data scientist, machine learning experience, AI r
     <span class="date">Aug 2024 -- Dec 2024</span>
   </div>
   <p class="supervisor-line">Supervisor: <strong>Professor Alice Oh</strong></p>
-  <p><span class="entry-label">Core problem:</span> Where does chain-of-thought reasoning in large language models break down once the task depends on language-specific and cultural context rather than on English-centric knowledge?</p>
-  <p><span class="entry-label">Contribution:</span> Built a cultural benchmark dataset for a low-resource language and ran the evaluation across proprietary and open-source models on language and reasoning tasks. Co-authored the resulting paper, accepted at an AACL-IJCNLP 2025 workshop.</p>
+  <p><span class="entry-label">Core problem:</span> LLM datasets are concentrated in high resource languages. Can an LLM answer cultural and linguistic questions in a low resource language under zero shot and few shot settings?</p>
+  <p><span class="entry-label">Contribution:</span> Helped build the dataset using a blind review process, ran benchmarking experiments across multiple proprietary and open-source LLMs, and studied cases where the models fail to understand language specific nuances. Co-authored the resulting paper, accepted at an AACL-IJCNLP 2025 workshop.</p>
 </div>
 
 </div>
@@ -122,8 +122,8 @@ keywords: "Adnan Sadik resume, data scientist, machine learning experience, AI r
     <span class="date">Apr 2026 &ndash; Sep 2026</span>
   </div>
   <p class="supervisor-line">Supervisor: <strong>Professor Hyunwoo J. Kim</strong></p>
-  <p><span class="entry-label">Core problem:</span> How can agentic frameworks be used to perform personalized health research, using wearable data ingestion together with population knowledge as context?</p>
-  <p><span class="entry-label">Contribution:</span> Led a KAIST team in a funded industry&ndash;academia programme and owned technical direction. Built a multi-agent system over Samsung Health data: per-user pattern mining, N-of-1 effect estimation, a ranking policy that weighs predicted effect against the probability of acceptance, and thirty-day what-if trajectory simulation.</p>
+  <p><span class="entry-label">Core problem:</span> Population evidence says what works on average and cannot size an effect for one person, while mining that person's own history is confounded: a stressful day causes both the extra coffee and the bad sleep. Can an agent run a genuine within person experiment instead of coaching on correlations?</p>
+  <p><span class="entry-label">Contribution:</span> Led a KAIST student team over six months in a funded industry&ndash;academia programme hosted by Samsung Life Insurance and owned technical direction end to end. Built an agentic loop that mines wearable history for a candidate relationship, designs a randomised N-of-1 trial, estimates the effect with an interval and acts only on conclusive results, with trial length set by a power analysis on that person's own residual variability. Designed a hybrid system of LLM agents over a deterministic computation and verification core, where an output guard discards any sentence whose numerals do not trace to a computed value, and ranked candidate actions by P(adherence) &times; benefit rather than by largest effect.</p>
   <a href="https://lifenologylab.co.kr/project/project3_Connection_9.php" class="project-link">Lifenology Lab</a>
 </div>
 
@@ -365,7 +365,7 @@ keywords: "Adnan Sadik resume, data scientist, machine learning experience, AI r
   <li><strong>Libraries & Frameworks:</strong> CUDA, PyTorch, NumPy, Pandas, Scikit-learn, SciPy, Django, FastAPI</li>
   <li><strong>Tools:</strong> PostgreSQL, Docker, Shell Scripting</li>
   <li><strong>Software Development:</strong> Object Oriented Programming, Algorithm Design, Functional Programming, Concurrency, Multithreading, Parallel Computing, Database Management</li>
-  <li><strong>Mathematics & Statistics:</strong> Stochastic Modeling (Markov Processes, Birth Death Models, Quasi Steady State), Time Series (State Space Models), Statistical Inference, Linear Models, Convex Optimization</li>
+  <li><strong>Mathematics & Statistics:</strong> Stochastic modeling (Markov processes, birth death models, PDE approximation), time series analysis (state space models), statistical and Bayesian inference, Monte Carlo, convex optimization</li>
 </ul>
 
 </div>
@@ -374,7 +374,7 @@ keywords: "Adnan Sadik resume, data scientist, machine learning experience, AI r
 <h2>Honors & Awards</h2>
 
 <div class="award-item">
-<strong>Top Quartile, Best-in-University Jane Street Prize</strong> – Simon Marais Mathematics Competition, 2024
+<strong>Jane Street Prize, Best-in-University</strong> – Simon Marais Mathematics Competition, 2024
 </div>
 
 <div class="award-item">
@@ -386,7 +386,7 @@ keywords: "Adnan Sadik resume, data scientist, machine learning experience, AI r
 </div>
 
 <div class="award-item">
-<strong>Bronze Medalist</strong> – Bangladesh Olympiad in Informatics, 2022
+<strong>Bronze Medalist</strong> – National Olympiad in Informatics, 2022
 </div>
 
 <div class="award-item">
@@ -420,7 +420,7 @@ keywords: "Adnan Sadik resume, data scientist, machine learning experience, AI r
 <h2>Other Interests</h2>
 
 <ul class="skills-list">
-  <li><strong>Competitive chess</strong> — Top 1% on Chess.com; winner of national and regional tournaments.</li>
+  <li><strong>Competitive chess</strong> — Top 0.1% on <a href="https://www.chess.com/member/adnansadik">Chess.com</a>; winner of multiple regional and intra-university competitions.</li>
 </ul>
 
 </div>

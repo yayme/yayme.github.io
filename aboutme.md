@@ -14,6 +14,14 @@ layout: page
   
   <div class="events-container">
     <div class="event">
+      <h3>November 2026</h3>
+      <p><strong>Oh Haeyoung&ndash;Ko Namkyung Scholarship</strong></p>
+      <ul>
+        <li>Awarded the Oh Haeyoung&ndash;Ko Namkyung Scholarship</li>
+      </ul>
+    </div>
+
+    <div class="event">
       <h3>September 2026</h3>
       <p><strong>Samsung Lifenology Demo Day</strong></p>
       <ul>
@@ -26,6 +34,15 @@ layout: page
       <p><strong>Started internship at HayanMind</strong></p>
       <ul>
         <li>Machine Learning and Forward Deployed Engineer Intern, R&amp;D team</li>
+      </ul>
+    </div>
+
+    <div class="event">
+      <h3>March 2026</h3>
+      <p><strong>Selected by Samsung Lifenology Lab</strong></p>
+      <ul>
+        <li>Selected with funding to work on an agentic system project</li>
+        <li>The only team selected with foreign nationals</li>
       </ul>
     </div>
 

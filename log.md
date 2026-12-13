@@ -4,6 +4,37 @@ Running record of changes to this repo, newest first. This file is listed under 
 
 ---
 
+## 2026-12-13 — Home page sidebar
+
+- `index.html` is now `full-width: true`, with the markdown card and a new `.mda-aside` in a
+  1180px flex row (`.mda-layout`). Below 980px they stack, card first.
+- Sidebar holds **Recent events** — five dated lines (Samsung demo day, HayanMind, Huawei, BLUCK,
+  Discover Citadel), taken from the About page — and a "Learn about my research projects →" link
+  to /research/. Styled as marginalia: monospace dates, hairline left rules, no card.
+- A publications section was added to the home page earlier the same week and reverted on request;
+  publications stay on the research page only.
+- Later the same week: Nov 2026 scholarship and Mar 2026 Samsung selection added (About page too,
+  newest first in both); organisation names bolded in the sidebar; "workshop" dropped from the
+  Nov 2025 line.
+- **Narrow-width fix.** Adnan reported the sidebar colliding with the card. Two causes: between
+  ~980 and 1150px the card was shrinking (`flex: 1 1 820px`), so its monospace header lines wrapped
+  mid-phrase, and below 980 the sidebar sat at the very bottom of a long page. The card is now
+  `flex: 0 1 820px` so it never squeezes, the stack breakpoint moved to 1150px (820 + 258 + gap +
+  container padding), and when stacked the events become an auto-fit grid (one column under 560px)
+  under a hairline rule. Checked at 1280, 1150, 1000, 880 and 375: no overlap, no horizontal scroll.
+- **The actual bug, found on the second report.** The card was not overlapping, it was being cut
+  off. In a column flex container `flex-basis` sets height, so `flex: 0 1 820px` capped the card at
+  820px tall and `overflow: hidden` clipped everything below it — the Expertise list was sliced
+  mid-line. Fixed with `.mda { flex: 0 0 auto; width: 100% }` inside the stacked media query.
+  Verified at 1280 (row), 1000 and 375: `scrollHeight` equals rendered height, contact line inside
+  the card, no horizontal scroll.
+
+**Preview setup moved out of the scratch directory.** `/private/tmp` cleanup kept deleting the
+Jekyll install, so it now lives in `~/.jekyll-preview` (Gemfile, `jekyll.sh`, vendored gems) and
+`.claude/launch.json` points there. That file is tracked, so the path is now committed.
+
+---
+
 ## 2026-12-02 — Publications added, wording aligned to the research CV
 
 Source: `~/Downloads/Adnan_Sadik_Research_CV.pdf`, which states a Problem and Contribution for every

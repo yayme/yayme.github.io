@@ -4,6 +4,7 @@ meta_description: "KAIST Mathematics & CS student. Two-time IMO bronze medalist,
 keywords: "Adnan Sadik, quantitative finance, KAIST mathematics, IMO bronze medal, APMO, Jane Street Prize, Discover Citadel, Bloomberg Market Concepts, probability theory, machine learning, statistical learning, stochastic processes, C++, CUDA"
 ext-css:
   - "https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;600&display=swap"
+full-width: true
 share-title: "Mathematics & Computer Science at KAIST"
 share-description: "Mathematics & CS student at KAIST. Two-time IMO and APMO bronze medalist, Jane Street Prize winner (Simon Marais), 1st place in Discover Citadel's trading and quant challenges. AI/ML internships at HayanMind and Huawei."
 redirect_from:
@@ -11,6 +12,8 @@ redirect_from:
   - /normalsite/index.html
   - /normalsite/home
 ---
+
+<div class="mda-layout">
 
 <div class="mda">
   <div class="mda-bar">
@@ -67,7 +70,7 @@ redirect_from:
     <p class="mda-desc block">Applied AI, deep learning, mathematical modeling.</p>
 
     <p class="mda-h2"><span class="mk">## </span>Currently looking for</p>
-    <p class="mda-desc block">Roles in AI/ML and performance engineering, quant development, and applied AI.</p>
+    <p class="mda-desc block">Internships and graduate roles in AI/ML, quant and applied AI.</p>
 
     <p class="mda-h2"><span class="mk">## </span>Competitions</p>
     <ul class="mda-list tight">
@@ -81,10 +84,95 @@ redirect_from:
   </div>
 </div>
 
+<aside class="mda-aside">
+  <p class="aside-h"><span class="mk">## </span>Recent events</p>
+  <ul class="aside-list">
+    <li><span class="aside-date">Nov 2026</span> Awarded the <strong>Oh Haeyoung&ndash;Ko Namkyung Scholarship</strong></li>
+    <li><span class="aside-date">Sep 2026</span> Presented the multi-agent wellness system at <strong>Samsung Lifenology</strong> Demo Day, Samsung Financial Campus</li>
+    <li><span class="aside-date">Jun 2026</span> Started as Machine Learning and Forward Deployed Engineer Intern at <strong>HayanMind</strong></li>
+    <li><span class="aside-date">Mar 2026</span> Selected with funding by <strong>Samsung Lifenology Lab</strong> for an agentic system project, the only team selected with foreign nationals</li>
+    <li><span class="aside-date">Jan 2026</span> Started as Research and Development Intern at <strong>Huawei</strong>, Hong Kong SAR</li>
+    <li><span class="aside-date">Nov 2025</span> BLUCK accepted at an AACL-IJCNLP 2025</li>
+    <li><span class="aside-date">Mar 2025</span> 1st place in the Trading and Quant Challenges at <strong>Discover Citadel</strong></li>
+  </ul>
+
+  <a class="aside-cta" href="{{ '/research/' | relative_url }}">Learn about my research projects <span class="aside-arrow">&rarr;</span></a>
+</aside>
+
+</div>
+
 <style>
 /* Markdown-file aesthetic: monospace structure, prose in the site body font */
+.mda-layout {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 2.2rem;
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.mda-aside {
+  flex: 0 0 258px;
+  font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 12.5px;
+  line-height: 1.6;
+  color: #6D5A4D;
+  padding-top: 42px;
+}
+
+.aside-h {
+  font-size: 13px;
+  font-weight: 700;
+  color: #3A2C29;
+  margin: 0 0 12px;
+}
+
+.aside-list {
+  list-style: none;
+  margin: 0 0 22px;
+  padding: 0;
+}
+
+.aside-list li {
+  padding-left: 11px;
+  border-left: 2px solid #E3D6BC;
+  margin-bottom: 11px;
+  font-family: "IBM Plex Sans", "Open Sans", Helvetica, Arial, sans-serif;
+  font-size: 13.5px;
+  color: #5C4A3F;
+}
+
+.aside-list li:hover { border-left-color: #D95F18; }
+
+.aside-list strong { color: #3A2C29; font-weight: 600; }
+
+.aside-date {
+  display: block;
+  font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+  font-size: 11.5px;
+  color: #9A8371;
+}
+
+.aside-cta {
+  display: inline-block;
+  font-family: "IBM Plex Sans", "Open Sans", Helvetica, Arial, sans-serif;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #C4470D;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(196, 71, 13, 0.35);
+  padding-bottom: 2px;
+}
+
+.aside-cta:hover { color: #D95F18; border-bottom-color: #D95F18; }
+.aside-cta:hover .aside-arrow { margin-left: 3px; }
+.aside-arrow { transition: margin-left 0.15s ease; }
+
 .mda {
   font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  flex: 0 1 820px;
+  width: 100%;
   max-width: 820px;
   margin: 0 auto;
   background: #FFFCF5;
@@ -161,6 +249,41 @@ redirect_from:
 
 .mda a { color: #C4470D; text-decoration: none; border-bottom: 1px solid rgba(196, 71, 13, 0.35); }
 .mda a:hover { color: #D95F18; border-bottom-color: #D95F18; }
+
+@media (max-width: 1150px) {
+  .mda-layout {
+    flex-direction: column;
+    align-items: center;
+    gap: 1.6rem;
+  }
+
+  /* In a column flex container flex-basis sets HEIGHT, so the card must go
+     back to auto or its 820px basis clips the content under overflow:hidden. */
+  .mda {
+    flex: 0 0 auto;
+    width: 100%;
+  }
+
+  .mda-aside {
+    flex: 1 1 auto;
+    width: 100%;
+    max-width: 820px;
+    padding-top: 0;
+    border-top: 1px solid #E3D6BC;
+    padding-top: 1.4rem;
+  }
+
+  /* side by side while there is room for two readable columns */
+  .aside-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 0 1.6rem;
+  }
+}
+
+@media (max-width: 560px) {
+  .aside-list { grid-template-columns: 1fr; }
+}
 
 @media (max-width: 600px) {
   .mda-body { padding: 22px 18px 26px; font-size: 13.5px; }

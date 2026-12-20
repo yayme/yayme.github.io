@@ -4,6 +4,21 @@ Running record of changes to this repo, newest first. This file is listed under 
 
 ---
 
+## 2026-12-20 — Samsung entry on the research page
+
+Added to Industry Experience, in the page's Problem/Contribution format. Adnan picked the
+methodology framing out of three drafts offered in chat: population evidence cannot size an effect
+for one person and a personal history is confounded, so the question is whether an agent can run a
+genuine within-person experiment. Contribution covers the N-of-1 trial design, power analysis on
+the individual's own residual variability, and acting only on conclusive results.
+
+- Header names the LIFENOLOGY LAB industry–academia collaboration programme with KAIST, the student
+  entrepreneur / technical lead role, and Professor Hyunwoo J. Kim.
+- Links out to the Lifenology project page and the blog write-up (`.rp-links`).
+- Order within Industry Experience, per Adnan: Huawei, HayanMind, Samsung.
+
+---
+
 ## 2026-12-13 — Home page sidebar
 
 - `index.html` is now `full-width: true`, with the markdown card and a new `.mda-aside` in a

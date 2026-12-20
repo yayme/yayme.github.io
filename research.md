@@ -58,6 +58,13 @@ keywords: "Adnan Sadik research, marked temporal point process, online event pro
 <h2>Industry Experience</h2>
 
 <div class="rp-entry">
+  <div class="rp-head"><span class="rp-org">Huawei, Hong Kong SAR</span><span class="rp-date">Jan 2026 – Mar 2026</span></div>
+  <div class="rp-meta">Research and Development Intern, Systems Lab · Supervisor: <strong>Dr. Wang Peng</strong></div>
+  <p class="rp-text"><span class="rp-label">Problem.</span> Serving stacks are tuned for uniform transformer architectures. Hybrid models interleave attention and state space (Mamba) layers with different memory profiles. How should KV cache management and the caching policy be modified for them?</p>
+  <p class="rp-text"><span class="rp-label">Contribution.</span> Contributed to research on optimizing LLM inference for hybrid model architectures, studying frameworks such as vLLM, SGLang and Marconi. Implemented and optimized inference throughput, latency and memory operations in C++ and CUDA, including sparse attention kernels, and owned benchmarking and profiling of the serving path.</p>
+</div>
+
+<div class="rp-entry">
   <div class="rp-head"><span class="rp-org">HayanMind, Seoul</span><span class="rp-date">Jun 2026 – present</span></div>
   <div class="rp-meta">Machine Learning Engineer Intern, R&amp;D Team · Supervisor: <strong>Dr. Mujin Cheon</strong></div>
   <p class="rp-text"><span class="rp-label">Problem.</span> Real world event processes can be modeled as marked temporal point processes. A deployed model in such a setting decays as the data distribution shifts, and the decay is confounded by model staleness and by the evaluation window being harder. Can we separate the two, and how do we get a retraining signal from that?</p>
@@ -65,10 +72,11 @@ keywords: "Adnan Sadik research, marked temporal point process, online event pro
 </div>
 
 <div class="rp-entry">
-  <div class="rp-head"><span class="rp-org">Huawei, Hong Kong SAR</span><span class="rp-date">Jan 2026 – Mar 2026</span></div>
-  <div class="rp-meta">Research and Development Intern, Systems Lab · Supervisor: <strong>Dr. Wang Peng</strong></div>
-  <p class="rp-text"><span class="rp-label">Problem.</span> Serving stacks are tuned for uniform transformer architectures. Hybrid models interleave attention and state space (Mamba) layers with different memory profiles. How should KV cache management and the caching policy be modified for them?</p>
-  <p class="rp-text"><span class="rp-label">Contribution.</span> Contributed to research on optimizing LLM inference for hybrid model architectures, studying frameworks such as vLLM, SGLang and Marconi. Implemented and optimized inference throughput, latency and memory operations in C++ and CUDA, including sparse attention kernels, and owned benchmarking and profiling of the serving path.</p>
+  <div class="rp-head"><span class="rp-org">Samsung Life Insurance</span><span class="rp-date">Apr 2026 – Sep 2026</span></div>
+  <div class="rp-meta">LIFENOLOGY LAB industry–academia collaboration programme with KAIST · Student entrepreneur, technical lead · Supervisor: <strong>Professor Hyunwoo J. Kim</strong></div>
+  <p class="rp-text"><span class="rp-label">Problem.</span> Population evidence says what works on average and cannot size an effect for one person, while mining that person's own history is confounded: a stressful day causes both the extra coffee and the bad sleep. Can an agent run a genuine within-person experiment instead of coaching on correlations?</p>
+  <p class="rp-text"><span class="rp-label">Contribution.</span> Led a KAIST student team over six months in a funded industry–academia programme hosted by Samsung Life Insurance, owning technical direction end to end. Built an agentic loop that mines wearable history for a candidate relationship, designs a randomised N-of-1 trial with length set by a power analysis on that person's own residual variability, estimates the effect with an interval, and acts only on conclusive results.</p>
+  <p class="rp-text rp-links"><a href="https://lifenologylab.co.kr/project/project3_Connection_9.php">Project page</a> · <a href="{{ '/2026-11-11-loop-on-a-person/' | relative_url }}">Build notes</a></p>
 </div>
 
 </div>
@@ -140,6 +148,10 @@ keywords: "Adnan Sadik research, marked temporal point process, online event pro
 }
 
 .rp-label { font-weight: 700; color: #8A7566; }
+
+.rp-links {
+  font-size: 0.9rem;
+}
 
 .rp-footnote {
   margin: 0.4rem 0 0;

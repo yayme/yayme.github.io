@@ -8,7 +8,7 @@ keywords: "Adnan Sadik research, marked temporal point process, online event pro
 
 <div class="rp">
 
-<p class="rp-interests"><span class="rp-interests-label">Research interests</span> Mathematical biology, applied AI, statistical modeling, diffusion models</p>
+<p class="rp-interests"><span class="rp-interests-label">Research interests</span> AI safety, agentic AI, mathematical biology, applied AI, statistical modeling</p>
 
 <h2>Education</h2>
 
@@ -61,7 +61,7 @@ keywords: "Adnan Sadik research, marked temporal point process, online event pro
   <div class="rp-head"><span class="rp-org">Huawei, Hong Kong SAR</span><span class="rp-date">Jan 2026 – Mar 2026</span></div>
   <div class="rp-meta">Research and Development Intern, Systems Lab · Supervisor: <strong>Dr. Wang Peng</strong></div>
   <p class="rp-text"><span class="rp-label">Problem.</span> Serving stacks are tuned for uniform transformer architectures. Hybrid models interleave attention and state space (Mamba) layers with different memory profiles. How should KV cache management and the caching policy be modified for them?</p>
-  <p class="rp-text"><span class="rp-label">Contribution.</span> Contributed to research on optimizing LLM inference for hybrid model architectures, studying frameworks such as vLLM, SGLang and Marconi. Implemented and optimized inference throughput, latency and memory operations in C++ and CUDA, including sparse attention kernels, and owned benchmarking and profiling of the serving path.</p>
+  <p class="rp-text"><span class="rp-label">Contribution.</span> Investigated prefix caching for hybrid Mamba&ndash;Transformer serving: vLLM paged KV allocation against SGLang's MambaRadixCache, where recurrent state updates in place and is reusable only at checkpoints. Evaluated Marconi style FLOP aware eviction, pricing a cache entry by recomputation saved per byte rather than by recency. Implemented and optimized inference throughput, latency and memory operations in C++ and CUDA, including sparse attention kernels, and owned benchmarking and profiling of the serving path.</p>
 </div>
 
 <div class="rp-entry">
@@ -72,10 +72,10 @@ keywords: "Adnan Sadik research, marked temporal point process, online event pro
 </div>
 
 <div class="rp-entry">
-  <div class="rp-head"><span class="rp-org">Samsung Life Insurance</span><span class="rp-date">Apr 2026 – Sep 2026</span></div>
-  <div class="rp-meta">LIFENOLOGY LAB industry–academia collaboration programme with KAIST · Student entrepreneur, technical lead · Supervisor: <strong>Professor Hyunwoo J. Kim</strong></div>
+  <div class="rp-head"><span class="rp-org">Samsung Lifenology Lab — Causal Agentic System for Wellness</span><span class="rp-date">Apr 2026 – Sep 2026</span></div>
+  <div class="rp-meta">Samsung Life Insurance, industry–academia collaboration programme with KAIST · Student entrepreneur, technical lead · Supervisor: <strong>Professor Hyunwoo J. Kim</strong></div>
   <p class="rp-text"><span class="rp-label">Problem.</span> Population evidence says what works on average and cannot size an effect for one person, while mining that person's own history is confounded: a stressful day causes both the extra coffee and the bad sleep. Can an agent run a genuine within-person experiment instead of coaching on correlations?</p>
-  <p class="rp-text"><span class="rp-label">Contribution.</span> Led a KAIST student team over six months in a funded industry–academia programme hosted by Samsung Life Insurance, owning technical direction end to end. Built an agentic loop that mines wearable history for a candidate relationship, designs a randomised N-of-1 trial with length set by a power analysis on that person's own residual variability, estimates the effect with an interval, and acts only on conclusive results.</p>
+  <p class="rp-text"><span class="rp-label">Contribution.</span> Led a three person team over six months in a funded industry&ndash;academia programme hosted by Samsung Life Insurance, owning the trial design and the agent architecture. Built an agentic loop that mines wearable history for a candidate relationship, designs a randomised N-of-1 trial with length set by a power analysis on that person's own residual variability, estimates the effect with an interval, and acts only on conclusive results. Designed a hybrid system of LLM agents over a deterministic computation and verification core, where an output guard discards any sentence whose numerals do not trace to a computed value, separating maker from checker by construction.</p>
   <p class="rp-text rp-links"><a href="https://lifenologylab.co.kr/project/project3_Connection_9.php">Project page</a> · <a href="{{ '/2026-11-11-loop-on-a-person/' | relative_url }}">Build notes</a></p>
 </div>
 

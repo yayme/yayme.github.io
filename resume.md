@@ -75,7 +75,7 @@ keywords: "Adnan Sadik resume, data scientist, machine learning experience, AI r
   </div>
   <p class="supervisor-line">Supervisor: <strong>Dr. Wang Peng</strong></p>
   <p><span class="entry-label">Core problem:</span> Serving stacks are tuned for uniform transformer architectures. Hybrid models interleave attention and state space (Mamba) layers with different memory profiles. How should KV cache management and the caching policy be modified for them?</p>
-  <p><span class="entry-label">Contribution:</span> Contributed to research on optimizing LLM inference for hybrid model architectures, studying frameworks such as vLLM, SGLang and Marconi. Implemented and optimized inference throughput, latency and memory operations in C++ and CUDA, including sparse attention kernels, and owned benchmarking and profiling of the serving path.</p>
+  <p><span class="entry-label">Contribution:</span> Investigated prefix caching for hybrid Mamba&ndash;Transformer serving: vLLM paged KV allocation against SGLang's MambaRadixCache, where recurrent state updates in place and is reusable only at checkpoints. Evaluated Marconi style FLOP aware eviction, pricing a cache entry by recomputation saved per byte rather than by recency. Implemented and optimized inference throughput, latency and memory operations in C++ and CUDA, including sparse attention kernels, and owned benchmarking and profiling of the serving path.</p>
 </div>
 
 <div class="experience-item">
@@ -117,13 +117,13 @@ keywords: "Adnan Sadik resume, data scientist, machine learning experience, AI r
 
 <div class="experience-item">
   <div class="company-header">
-    <h3>Samsung Lifenology Lab, South Korea</h3>
-    <span class="role">Student Entrepreneur, LIFENOLOGY LAB Industry&ndash;Academia Program</span>
+    <h3>Samsung Lifenology Lab &mdash; Causal Agentic System for Wellness</h3>
+    <span class="role">Student Entrepreneur, Samsung Life Insurance Industry&ndash;Academia Collaboration Program</span>
     <span class="date">Apr 2026 &ndash; Sep 2026</span>
   </div>
   <p class="supervisor-line">Supervisor: <strong>Professor Hyunwoo J. Kim</strong></p>
   <p><span class="entry-label">Core problem:</span> Population evidence says what works on average and cannot size an effect for one person, while mining that person's own history is confounded: a stressful day causes both the extra coffee and the bad sleep. Can an agent run a genuine within person experiment instead of coaching on correlations?</p>
-  <p><span class="entry-label">Contribution:</span> Led a KAIST student team over six months in a funded industry&ndash;academia programme hosted by Samsung Life Insurance and owned technical direction end to end. Built an agentic loop that mines wearable history for a candidate relationship, designs a randomised N-of-1 trial, estimates the effect with an interval and acts only on conclusive results, with trial length set by a power analysis on that person's own residual variability. Designed a hybrid system of LLM agents over a deterministic computation and verification core, where an output guard discards any sentence whose numerals do not trace to a computed value, and ranked candidate actions by P(adherence) &times; benefit rather than by largest effect.</p>
+  <p><span class="entry-label">Contribution:</span> Led a three person team over six months in a funded industry&ndash;academia programme hosted by Samsung Life Insurance, owning the trial design and the agent architecture. Built an agentic loop that mines wearable history for a candidate relationship, designs a randomised N-of-1 trial, estimates the effect with an interval and acts only on conclusive results, with trial length set by a power analysis on that person's own residual variability. Designed a hybrid system of LLM agents over a deterministic computation and verification core, where an output guard discards any sentence whose numerals do not trace to a computed value, and ranked candidate actions by P(adherence) &times; benefit rather than by largest effect.</p>
   <a href="https://lifenologylab.co.kr/project/project3_Connection_9.php" class="project-link">Lifenology Lab</a>
 </div>
 
@@ -361,9 +361,9 @@ keywords: "Adnan Sadik resume, data scientist, machine learning experience, AI r
 <h2>Technical Skills</h2>
 
 <ul class="skills-list">
-  <li><strong>Languages:</strong> Python, C++, C, F#, SQL, JavaScript, Scala</li>
-  <li><strong>Libraries & Frameworks:</strong> CUDA, PyTorch, NumPy, Pandas, Scikit-learn, SciPy, Django, FastAPI</li>
-  <li><strong>Tools:</strong> PostgreSQL, Docker, Shell Scripting</li>
+  <li><strong>Languages:</strong> Python, C++, C, CUDA, SQL, R, Scala, F#, JavaScript</li>
+  <li><strong>Libraries & Frameworks:</strong> PyTorch, NumPy, Pandas, SciPy, Scikit-learn, LangChain, LangGraph, Django, FastAPI</li>
+  <li><strong>Systems & Tools:</strong> Git, Docker, PostgreSQL, Shell scripting, LaTeX</li>
   <li><strong>Software Development:</strong> Object Oriented Programming, Algorithm Design, Functional Programming, Concurrency, Multithreading, Parallel Computing, Database Management</li>
   <li><strong>Mathematics & Statistics:</strong> Stochastic modeling (Markov processes, birth death models, PDE approximation), time series analysis (state space models), statistical and Bayesian inference, Monte Carlo, convex optimization</li>
 </ul>

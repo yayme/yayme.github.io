@@ -4,6 +4,31 @@ Running record of changes to this repo, newest first. This file is listed under 
 
 ---
 
+## 2026-12-23 — Integrated the updated research-intern resume
+
+Source: a newer `~/Downloads/Adnan_Sadik_Resume_Research_Intern.pdf`. Merged its new detail into
+the research and resume pages without touching their styling, infographics or site-only content.
+
+- **Huawei** (both pages): the generic "studied vLLM, SGLang and Marconi" line replaced by what was
+  actually done — prefix caching for hybrid Mamba–Transformer serving, vLLM paged KV allocation
+  against SGLang's MambaRadixCache (recurrent state updates in place, reusable only at
+  checkpoints), and Marconi style FLOP aware eviction pricing a cache entry by recomputation saved
+  per byte rather than by recency. The C++/CUDA and benchmarking sentence stays.
+- **Samsung** (both pages): project now named "Causal Agentic System for Wellness"; "led a KAIST
+  student team … owning technical direction end to end" → "led a three person team … owning the
+  trial design and the agent architecture"; research page gains the verification-core sentence the
+  resume page already had.
+- **Research interests** (research page): AI safety and agentic AI added, diffusion models dropped,
+  per the new resume.
+- **Skills** (resume page): merged rather than replaced — added CUDA and R to languages, LangChain
+  and LangGraph to libraries, Git and LaTeX to tools (now "Systems & Tools"), keeping F#,
+  JavaScript, Django, FastAPI and PostgreSQL, which the resume does not list.
+
+Left as they are: the resume page's Huawei dates (Dec 2025, where the PDF says Jan 2026) and
+HayanMind dates (Aug 2026, where the PDF says present), since the brief was content, not dates.
+
+---
+
 ## 2026-12-20 — Samsung entry on the research page
 
 Added to Industry Experience, in the page's Problem/Contribution format. Adnan picked the

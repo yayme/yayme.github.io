@@ -4,6 +4,20 @@ Running record of changes to this repo, newest first. This file is listed under 
 
 ---
 
+## 2026-12-26 — Sitemap fixes before Search Console submission
+
+Adnan was about to submit the sitemap in Google Search Console (nothing submitted yet).
+
+- `/canvas/` added: it is in the navbar and returns 200 but was never listed.
+- Page URLs now carry trailing slashes, matching each page's own `rel=canonical`; the old forms
+  (`/aboutme`) 301-redirect to the slashed ones, so every crawl was taking a redirect hop.
+- Verified the built file parses as XML with 11 URLs. `robots.txt` already points at it.
+
+Submit as `sitemap.xml` in Search Console. Note the repo has both a hand-written `sitemap.xml` and
+the `jekyll-sitemap` plugin; the file wins, so new pages must be added here by hand.
+
+---
+
 ## 2026-12-23 — Integrated the updated research-intern resume
 
 Source: a newer `~/Downloads/Adnan_Sadik_Resume_Research_Intern.pdf`. Merged its new detail into

@@ -4,6 +4,23 @@ Running record of changes to this repo, newest first. This file is listed under 
 
 ---
 
+## 2026-12-28 — "Page with redirect" in Search Console
+
+Cause found: **every navbar link pointed at the unslashed URL**. `navbar-links` in `_config.yml`
+held `"aboutme"`, which `relative_url` renders as `/aboutme`, and GitHub Pages 301s that to
+`/aboutme/`. So Google met a redirect on all six main pages, from every page on the site.
+
+- `navbar-links` values now end in a slash, and the same fix applied to the remaining unslashed
+  internal links: `/resume` in the home page contact line, `'/blog'` twice in `aboutme.md`, and
+  `'/tags'` in the post layout.
+- Verified in the local build: no internal `href` is missing its slash on any page checked.
+
+Still reported, and intentional — the meta-refresh stubs that keep old URLs alive: `/home/`,
+`/about/`, `/cv/`, `/normalsite/` (plus `/normalsite/home` and `/normalsite/index.html`). Nothing
+links to them; Google indexes their targets instead. They will stay in that report permanently.
+
+---
+
 ## 2026-12-26 — Sitemap fixes before Search Console submission
 
 Adnan was about to submit the sitemap in Google Search Console (nothing submitted yet).

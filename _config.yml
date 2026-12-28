@@ -23,12 +23,12 @@ author: Adnan Sadik
 ###############################################
 
 navbar-links:
-  About Me: "aboutme"
-  Resume: "resume"
-  Canvas: "canvas"
-  Projects: "projects"
-  Research: "research"
-  Blog: "blog"
+  About Me: "aboutme/"
+  Resume: "resume/"
+  Canvas: "canvas/"
+  Projects: "projects/"
+  Research: "research/"
+  Blog: "blog/"
   # Resources:
   #   - Beautiful Jekyll: "https://beautifuljekyll.com"
   #   - Learn markdown: "https://www.markdowntutorial.com/"

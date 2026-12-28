@@ -100,7 +100,7 @@ layout: page
 </div>
 
 <div class="blog-posts-section">
-  <h2><a href="{{ '/blog' | relative_url }}" class="blog-section-title">📝 Blog Posts</a></h2>
+  <h2><a href="{{ '/blog/' | relative_url }}" class="blog-section-title">📝 Blog Posts</a></h2>
   
   <div class="blog-posts-container">
     {% assign recent_posts = site.posts | slice: 0, 5 %}
@@ -134,7 +134,7 @@ layout: page
   </div>
   
   <div class="view-all-posts">
-    <a href="{{ '/blog' | relative_url }}" class="view-all-btn">View All Posts →</a>
+    <a href="{{ '/blog/' | relative_url }}" class="view-all-btn">View All Posts →</a>
   </div>
 </div>
 
